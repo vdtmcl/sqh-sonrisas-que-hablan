@@ -53,6 +53,7 @@ export function Blog() {
                     </p>
                     <h2 className="mt-3 text-xl font-black leading-tight md:text-2xl">{episode.title}</h2>
                     <p className="mt-3 text-sm font-bold leading-6 text-ri-ink/65">{episode.subtitle}</p>
+                    {episode.guest && <p className="mt-3 text-sm leading-6 text-ri-ink/70">{episode.guest}</p>}
                     {!articles[episode.slug] && <p className="mt-5 text-sm text-ri-ink/55">Nota en preparación</p>}
                     <a
                       href={episodePath(episode.slug)}
