@@ -4,7 +4,7 @@ export type Article = { title: string; metaTitle: string; description: string; b
 export const articles: Record<string, Article> = {
   "periodontitis-y-encias": {
     "title": "¿La periodontitis tiene cura? Claves clínicas sobre estabilidad periodontal, controles y salud de las encías",
-    "metaTitle": "¿La periodontitis tiene cura? Guía clínica de tus encías",
+    "metaTitle": "¿La periodontitis tiene cura? Dra. Yufon Chau | SQH",
     "description": "Descubre si la periodontitis tiene cura, en qué se diferencia de la gingivitis y cada cuánto debes ir a control según la Dra. Yufon Chau en el podcast SQH.",
     "blocks": [
       {
@@ -208,7 +208,7 @@ export const articles: Record<string, Article> = {
   },
   "regeneracion-osea-guiada": {
     "title": "¿Qué es la regeneración ósea guiada y cuándo se necesita? Análisis clínico del Dr. Pablo González Rojas",
-    "metaTitle": "Regeneración ósea guiada: qué es y cuándo se indica | SQH",
+    "metaTitle": "Regeneración ósea guiada | Dr. Pablo González | SQH",
     "description": "El Dr. Pablo González Rojas, cirujano maxilofacial de Red Implantología, explica qué es la regeneración ósea guiada, sus indicaciones y su rol en implantes.",
     "blocks": [
       {
