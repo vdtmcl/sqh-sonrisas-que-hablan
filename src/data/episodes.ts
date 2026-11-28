@@ -68,7 +68,7 @@ export const episodes = [
     description:
       "Causas, prevención, tratamiento, mantenimiento y el rol del paciente en una condición que requiere seguimiento profesional y decisiones sostenidas. La conversación muestra por qué las encías son una base crítica para cualquier tratamiento oral y cómo la periodontitis se entiende mejor cuando se observa como salud de largo plazo.",
     idea: "No hay rehabilitación sólida sin salud periodontal.",
-    guest: "Yufon Chau, especialista en periodoncia y docente universitario.",
+    guest: "Yufon Chau, especialista en periodoncia y docente universitaria.",
     embed: "https://youtu.be/DneKThi_S54?si=3lvf5k8QoiZCtYPj"
   },
   {
