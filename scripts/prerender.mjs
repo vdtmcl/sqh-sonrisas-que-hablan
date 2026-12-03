@@ -12,7 +12,8 @@ const routes = [
   "/episodios/periodontitis-y-encias",
   "/episodios/dientes-fijos-en-48-horas",
   "/episodios/proveedores-de-excelencia",
-  "/preview"
+  "/preview",
+  "/404.html"
 ];
 
 const vite = await createServer({
@@ -30,7 +31,11 @@ try {
     const page = template
       .replace(/<!-- SEO_HEAD_START -->[\s\S]*?<!-- SEO_HEAD_END -->/, rendered.seoMarkup)
       .replace('<div id="root"></div>', `<div id="root">${rendered.body}</div>`);
-    const outputPath = route === "/" ? resolve("dist/index.html") : resolve("dist", route.slice(1), "index.html");
+    const outputPath = route === "/"
+      ? resolve("dist/index.html")
+      : route === "/404.html"
+        ? resolve("dist/404.html")
+        : resolve("dist", route.slice(1), "index.html");
 
     await mkdir(dirname(outputPath), { recursive: true });
     await writeFile(outputPath, page, "utf8");

@@ -139,7 +139,7 @@ export const blogSeo: PageSeo = {
   title: "Blog SQH | Entrevistas de odontología y salud oral",
   description:
     "Notas de SQH Podcast sobre odontología, salud oral, implantología y tecnología aplicada, basadas en conversaciones con especialistas de distintas áreas.",
-  canonical: `${siteUrl}/blog`,
+  canonical: `${siteUrl}/blog/`,
   robots: "index,follow",
   ogType: "website",
   image: "https://sqh.cl/social-share.jpg",
@@ -147,8 +147,8 @@ export const blogSeo: PageSeo = {
   structuredData: {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "@id": `${siteUrl}/blog#collection`,
-    url: `${siteUrl}/blog`,
+    "@id": `${siteUrl}/blog/#collection`,
+    url: `${siteUrl}/blog/`,
     name: "Blog SQH | Entrevistas de odontología y salud oral",
     description:
       "Notas de SQH Podcast sobre odontología, salud oral, implantología y tecnología aplicada, basadas en conversaciones con especialistas de distintas áreas.",
@@ -166,7 +166,7 @@ export const blogSeo: PageSeo = {
 export const previewSeo: PageSeo = {
   title: "Vista previa | SQH",
   description: "Vista previa técnica de componentes de SQH.",
-  canonical: `${siteUrl}/preview`,
+  canonical: `${siteUrl}/preview/`,
   robots: "noindex,nofollow",
   ogType: "website",
   image: homeSeo.image,

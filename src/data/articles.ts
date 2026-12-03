@@ -3,9 +3,9 @@ export type ArticleBlock = { type: "heading" | "question" | "paragraph" | "list"
 export type Article = { title: string; metaTitle: string; description: string; blocks: ArticleBlock[] };
 export const articles: Record<string, Article> = {
   "periodontitis-y-encias": {
-    "title": "¿La periodontitis tiene cura? Claves clínicas sobre estabilidad periodontal, controles y salud de las encías",
-    "metaTitle": "¿La periodontitis tiene cura? Dra. Yufon Chau | SQH",
-    "description": "Descubre si la periodontitis tiene cura, en qué se diferencia de la gingivitis y cada cuánto debes ir a control según la Dra. Yufon Chau en el podcast SQH.",
+    "title": "¿La periodontitis tiene cura? Diferencias con la gingivitis y controles",
+    "metaTitle": "¿La periodontitis tiene cura? Gingivitis y controles | SQH",
+    "description": "La Dra. Yufon Chau explica en SQH qué distingue a la periodontitis de la gingivitis y cómo se planifican los controles periodontales.",
     "blocks": [
       {
         "type": "paragraph",
@@ -17,7 +17,7 @@ export const articles: Record<string, Article> = {
       },
       {
         "type": "heading",
-        "text": "Gingivitis vs. periodontitis: dónde está el límite de la reversibilidad"
+        "text": "¿Cuál es la diferencia entre gingivitis y periodontitis?"
       },
       {
         "type": "paragraph",
@@ -795,9 +795,9 @@ export const articles: Record<string, Article> = {
     ]
   },
   "kinesiologia-y-odontologia": {
-    "title": "Kinesiología & Odontología: el vínculo clínico entre la mandíbula, el cuello y el dolor orofacial con el Klgo. Mario Páez García",
-    "metaTitle": "Kinesiología y Odontología: ATM y dolor | Klgo. Mario Páez",
-    "description": "El kinesiólogo Mario Páez García y el Dr. Max Lizana explican en SQH la relación entre cuello, postura, ATM y bruxismo, y cuándo derivar entre kinesiología y dentista.",
+    "title": "Dolor de mandíbula y de cuello: ¿qué relación tienen con la ATM y el bruxismo?",
+    "metaTitle": "Dolor de mandíbula, ATM y bruxismo | SQH Podcast",
+    "description": "Mario Páez García y el Dr. Max Lizana conversan sobre dolor mandibular, cuello, ATM y bruxismo, y cómo colaboran kinesiología y odontología.",
     "blocks": [
       {
         "type": "paragraph",
@@ -809,7 +809,7 @@ export const articles: Record<string, Article> = {
       },
       {
         "type": "heading",
-        "text": "Ver a la persona como un todo: por qué dolor no siempre equivale a daño estructural"
+        "text": "Dolor de mandíbula y cuello: por qué el dolor no siempre equivale a daño estructural"
       },
       {
         "type": "paragraph",

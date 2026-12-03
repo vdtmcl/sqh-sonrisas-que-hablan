@@ -19,7 +19,7 @@ export function Header() {
           Quiero participar
         </a>
         <div className="flex items-center gap-3 text-xs font-bold text-white sm:gap-4 sm:text-sm lg:hidden">
-          <a href="/blog" className="transition hover:text-ri-red">Blog</a>
+          <a href="/blog/" className="transition hover:text-ri-red">Blog</a>
           <a href="/#contacto" className="rounded-full border border-white/20 px-3 py-2 font-bold text-white">
             Contacto
           </a>
